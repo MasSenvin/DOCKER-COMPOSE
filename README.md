@@ -101,24 +101,6 @@ Setelah seluruh *container* berjalan, layanan dapat diakses melalui peramban (*b
 
 ---
 
-## 📸 Dokumentasi & Bukti Pengujian
-
-> *Catatan: Unggah gambar tangkapan layar Anda ke folder `docs/images/` di repositori ini agar gambar tampil otomatis.*
-
-### 1. Proses Up & Status Container Running (`docker compose ps`)
-![Proses Docker Compose Up](docs/images/docker-up.png)
-![Status Container Running](docs/images/docker-ps.png)
-
-### 2. Tampilan Homepage Laravel (`http://localhost:8000`)
-![Homepage Toko Kami](docs/images/homepage.png)
-
-### 3. Halaman Daftar Produk Terkoneksi Database (`http://localhost:8000/product`)
-![Halaman Produk](docs/images/product-page.png)
-
-### 4. Verifikasi Data pada phpMyAdmin (`http://localhost:8080`)
-![Tampilan phpMyAdmin](docs/images/phpmyadmin.png)
-
----
 
 ## 🛑 Menghentikan Layanan
 
